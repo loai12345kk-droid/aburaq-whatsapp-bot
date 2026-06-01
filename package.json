@@ -1,0 +1,16 @@
+{
+  "name": "alburaq-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Cloud API bot for Al-Buraq admissions and scholarships platform",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
